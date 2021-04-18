@@ -3,12 +3,14 @@
 Get information about the environment in front of the sensor.
 
 ## Recipe
-
+```
 III
 IRI
 III
+```
 
 I = Iron Ingot
+
 R = Redstone Dust
 
 ## Usage
