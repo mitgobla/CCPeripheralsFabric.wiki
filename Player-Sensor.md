@@ -3,15 +3,8 @@
 Get count of players in a 16 block radius of the sensor.
 
 ## Recipe
-```
-III
-IEI
-III
-```
 
-I = Iron Ingot
-
-E = Ender Eye
+![Player Sensor Recipe](https://raw.githubusercontent.com/mitgobla/CCPeripheralsFabric/main/docs/recipes/blocks/player_sensor.png)
 
 ## Usage
 ```lua
