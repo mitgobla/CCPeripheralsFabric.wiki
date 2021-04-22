@@ -3,15 +3,8 @@
 Get information about the environment in front of the sensor.
 
 ## Recipe
-```
-III
-IRI
-III
-```
 
-I = Iron Ingot
-
-R = Redstone Dust
+![Environment Sensor Recipe](https://raw.githubusercontent.com/mitgobla/CCPeripheralsFabric/main/docs/recipes/blocks/environment_sensor.png)
 
 ## Usage
 ```lua
