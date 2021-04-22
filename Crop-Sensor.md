@@ -7,15 +7,7 @@ Detects a standard farm of 9x9 size. Works with any plantable crop (wheat, potat
 ![Example Farm](https://imgur.com/BCXijEo.png)
 
 ## Recipe
-```
-III
-IWI
-III
-```
-
-I = Iron Ingot
-
-W = Wheat
+![Crop Sensor Recipe](https://raw.githubusercontent.com/mitgobla/CCPeripheralsFabric/main/docs/recipes/blocks/crop_sensor.png)
 
 ## Usage
 ```lua
