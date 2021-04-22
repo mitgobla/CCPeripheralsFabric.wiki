@@ -2,6 +2,16 @@
 
 Find crafting recipes and usages here.
 
+## Crafting Components
+
+* [Fan Blade](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Fan-Blade)
+* [Circuit](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Circuit)
+* [DHT Sensor](https://github.com/mitgobla/CCPeripheralsFabric/wiki/DHT-Sensor)
+* [Gauge Meter](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Gauge-Meter)
+* [Motion Sensor](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Motion-Sensor)
+* [Speaker](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Speaker)
+* [Counter](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Counter)
+
 ## Sensors and Machines
 
 ### Sensors
