@@ -3,27 +3,8 @@
 Pushes entities in front of the fan up to 5 blocks.
 
 ## Recipe
-```
- I
-IFI
- I
-```
 
-I = Iron Ingot
-
-F = Fan Blade
-
-_Fan Blade:_
-
-```
- N 
-NRN
- N
-```
-
-N = Iron Nugget
-
-R = Redstone Dust
+![Fan Machine Recipe](https://raw.githubusercontent.com/mitgobla/CCPeripheralsFabric/main/docs/recipes/blocks/fan_machine.png)
 
 ## Usage
 ```lua
