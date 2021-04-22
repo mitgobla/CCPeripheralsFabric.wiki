@@ -1,5 +1,6 @@
 ## Crafting Components
 
+* [Peripheral Box](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Peripheral-Box)
 * [Fan Blade](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Fan-Blade)
 * [Circuit](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Circuit)
 * [DHT Sensor](https://github.com/mitgobla/CCPeripheralsFabric/wiki/DHT-Sensor)
