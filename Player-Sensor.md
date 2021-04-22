@@ -17,7 +17,8 @@ E = Ender Eye
 ```lua
 -- Wrap example
 player_sensor = peripheral.wrap("left")
-data = player_sensor.getPlayerCount()
+player_count = player_sensor.getPlayerCount()
+player_names = player_sensor.getPlayers()
 
 -- os.pullEvent example
 -- Waits for at least 1 player in range.
@@ -30,3 +31,7 @@ print(player_count)
 ### `.getPlayerCount()`
 
 Returns an integer of players in range.
+
+### `.getPlayers()`
+
+Returns a list of strings (player names) that are in range of the sensor.
