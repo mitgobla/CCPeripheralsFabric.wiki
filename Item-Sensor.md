@@ -4,15 +4,7 @@ Get count of items in a 8x1x8 area around the sensor
 
 ## Recipe
 
-```
-III
-ISI
-III
-```
-
-I = Iron Ingot
-
-S = Stick
+![Item Sensor Recipe](https://raw.githubusercontent.com/mitgobla/CCPeripheralsFabric/main/docs/recipes/blocks/item_sensor.png)
 
 ## Usage
 ```lua
