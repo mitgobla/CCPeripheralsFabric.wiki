@@ -3,15 +3,7 @@
 Sends messages in chat or above the hotbar to all players in a range of 32 blocks of the machine.
 
 ## Recipe
-```
- I
-INI
- I
-```
-
-I = Iron Ingot
-
-N = Note Block
+![ChatBox Recipe](https://raw.githubusercontent.com/mitgobla/CCPeripheralsFabric/main/docs/recipes/blocks/chatbox_machine.png)
 
 ## Usage
 ```lua
