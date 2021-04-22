@@ -35,3 +35,7 @@ Returns an integer of the total crops planted in the 9x9 area.
 ### `.getMatureCropCount()`
 
 Returns an integer of the total crops fully grown in the 9x9 area.
+
+### `.showCrops()`
+
+Particles are briefly displayed above the crops that the sensor can detect in the 9x9 area. Useful for debugging.
