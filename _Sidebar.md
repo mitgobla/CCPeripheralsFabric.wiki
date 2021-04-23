@@ -1,3 +1,5 @@
+[Home](https://github.com/mitgobla/CCPeripheralsFabric/wiki)
+
 ## Crafting Components
 
 * [Peripheral Box](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Peripheral-Box)
@@ -8,6 +10,7 @@
 * [Motion Sensor](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Motion-Sensor)
 * [Speaker](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Speaker)
 * [Counter](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Counter)
+* [RGB LED](https://github.com/mitgobla/CCPeripheralsFabric/wiki/RGB-LED)
 
 ## Sensors and Machines
 
@@ -22,3 +25,4 @@
 
 * [Chatbox Machine](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Chatbox-Machine)
 * [Fan Machine](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Fan-Machine)
+* [LED Block](https://github.com/mitgobla/CCPeripheralsFabric/wiki/LED-Block)
