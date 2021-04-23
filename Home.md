@@ -12,6 +12,7 @@ Find crafting recipes and usages here.
 * [Motion Sensor](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Motion-Sensor)
 * [Speaker](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Speaker)
 * [Counter](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Counter)
+* [RGB LED](https://github.com/mitgobla/CCPeripheralsFabric/wiki/RGB-LED)
 
 ## Sensors and Machines
 
@@ -26,3 +27,4 @@ Find crafting recipes and usages here.
 
 * [Chatbox Machine](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Chatbox-Machine)
 * [Fan Machine](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Fan-Machine)
+* [LED Block](https://github.com/mitgobla/CCPeripheralsFabric/wiki/LED-Block)
