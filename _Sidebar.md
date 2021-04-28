@@ -26,3 +26,4 @@
 * [Chatbox Machine](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Chatbox-Machine)
 * [Fan Machine](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Fan-Machine)
 * [LED Block](https://github.com/mitgobla/CCPeripheralsFabric/wiki/LED-Block)
+* [Vacuum](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Vacuum)
