@@ -27,3 +27,8 @@
 * [Fan Machine](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Fan-Machine)
 * [LED Block](https://github.com/mitgobla/CCPeripheralsFabric/wiki/LED-Block)
 * [Vacuum](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Vacuum)
+
+## Types
+
+* [ItemType](https://github.com/mitgobla/CCPeripheralsFabric/wiki/ItemType)
+* [PlayerType](https://github.com/mitgobla/CCPeripheralsFabric/wiki/PlayerType)
