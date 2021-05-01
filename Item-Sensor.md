@@ -23,3 +23,7 @@ print(item_count)
 ### `.getItemCount()`
 
 Returns an integer of items in the area.
+
+### `.getItems()`
+
+Returns a table populated with [ItemType](https://github.com/mitgobla/CCPeripheralsFabric/wiki/ItemType).
