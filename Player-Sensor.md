@@ -27,4 +27,4 @@ Returns an integer of players in range.
 
 ### `.getPlayers()`
 
-Returns a list of strings (player names) that are in range of the sensor.
+Returns a table populated with [PlayerType](https://github.com/mitgobla/CCPeripheralsFabric/wiki/PlayerType).
