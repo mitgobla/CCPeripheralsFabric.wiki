@@ -32,3 +32,4 @@
 
 * [ItemType](https://github.com/mitgobla/CCPeripheralsFabric/wiki/ItemType)
 * [PlayerType](https://github.com/mitgobla/CCPeripheralsFabric/wiki/PlayerType)
+* [LivingEntityType](https://github.com/mitgobla/CCPeripheralsFabric/wiki/LivingEntityType)
