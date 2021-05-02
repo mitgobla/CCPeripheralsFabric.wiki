@@ -20,6 +20,8 @@
 * [Player Sensor](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Player-Sensor)
 * [Item Sensor](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Item-Sensor)
 * [Crop Sensor](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Crop-Sensor)
+* [Entity Sensor](https://github.com/mitgobla/CCPeripheralsFabric/wiki/Entity-Sensor)
+
 
 ### Machines
 
